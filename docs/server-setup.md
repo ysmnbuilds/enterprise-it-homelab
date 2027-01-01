@@ -2,7 +2,7 @@
 ## Virtualization
 I chose to use [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads) to create a separate learning environment where I can experiment with server configurations without modifying my host operating system.
 
-I downloaded the [Windows Server 2025 ISO file](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025)from the Microsoft Evaluation Center. An ISO file is a digital dic image that contains the opearting system installation files.
+I downloaded the [Windows Server 2025 ISO file](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025) from the Microsoft Evaluation Center. An ISO file is a digital dic image that contains the opearting system installation files.
 
 ## Virtual Machine Configuration
 
