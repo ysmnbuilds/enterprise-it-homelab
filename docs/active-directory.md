@@ -5,7 +5,6 @@
 ## Domain Controller Configuration
 
 ## Organizational Unit Structure
-## Organizational Unit Structure
 ```text
 corp.example.test
 └── Company
