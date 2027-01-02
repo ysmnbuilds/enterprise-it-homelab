@@ -35,3 +35,11 @@ DHCP was disabled in the virtual network because IP addresses are assigned manua
 ## Default Gateway
 
 Configured the default gateway to allow the server to communicate with devices outside the local subnet.
+
+## DNS Configuration
+
+Domain Name Sytem (DNS) is used to translate domain names, for example domain.com, into numerical IP-addresses.
+
+In this lab environment, DC01 also runs a DNS Server role as part of the Active Directory infrastructure. The server uses the loopback address (127.0.0.1) to communicate with its own DNS service.
+
+Other devices in the lab network will use DC01's network IP address (192.168.50.10) as their DNS server to locate Active Directory services.
