@@ -1,14 +1,20 @@
 # Network Configuration
 
+## Network Settings
+
 | Configuration | Value |
 | --- | --- |
 | Network name | LabNetwork |
 | Network mode | NAT Network |
 | Subnet | 192.168.50.0/24 |
+| Server hostname | DC01 |
 | Server IP address | 192.168.50.10 |
 | Subnet mask | 255.255.255.0 |
 | Default gateway | 192.168.50.1 |
 | DHCP | Disabled |
+| DNS server (IPv4) | 127.0.0.1 |
+| DNS server (IPv6) | ::1 |
+| DNS suffix | corp.example.test |
 
 ## NAT Network
 
